@@ -7,7 +7,7 @@ Force UI uses Tailwind CSS in the background. Any product using the Force UI lib
 ### How can Force UI be used?
 Force UI library can be installed using npm package manager. Since this library is still in it’s alpha phase, we need to use the staging branch.
 
-Using Force UI as a dependency -
+Using Force UI as a dependency in package.json -
 ```js
 "@bsf/force-ui": "github:brainstormforce/force-ui#staging",
 ```
