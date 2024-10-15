@@ -9,7 +9,7 @@ Force UI library can be installed using npm package manager. Since this library 
 
 Using Force UI as a dependency in package.json -
 ```js
-"@bsf/force-ui": "github:brainstormforce/force-ui#staging",
+"@bsf/force-ui": "git+https://github.com/brainstormforce/force-ui#1.0.0",
 ```
 
 Defining the Tailwind CSS file for the host plugin.
@@ -241,24 +241,5 @@ theme: {
 
 ### Which components are available in Force UI?
 
-- [Alert](https://github.com/brainstormforce/force-ui/blob/staging/src/components/alert/readme.md)
-- [Avatar](https://github.com/brainstormforce/force-ui/blob/staging/src/components/avatar/readme.md)
-- [Badge](https://github.com/brainstormforce/force-ui/blob/staging/src/components/badge/readme.md)
-- [Button](https://github.com/brainstormforce/force-ui/blob/staging/src/components/button/readme.md)
-- [Checkbox](https://github.com/brainstormforce/force-ui/blob/staging/src/components/checkbox/readme.md)
-- [Container](https://github.com/brainstormforce/force-ui/blob/staging/src/components/container/readme.md)
-- [EditorInput](https://github.com/brainstormforce/force-ui/blob/staging/src/components/editor-input/readme.md)
-- [Input](https://github.com/brainstormforce/force-ui/blob/staging/src/components/input/readme.md)
-- [Label](https://github.com/brainstormforce/force-ui/blob/staging/src/components/label/readme.md)
-- [Loader](https://github.com/brainstormforce/force-ui/blob/staging/src/components/loader/readme.md)
-- [ProgressBar](https://github.com/brainstormforce/force-ui/blob/staging/src/components/progress-bar/readme.md)
-- [RadioButton](https://github.com/brainstormforce/force-ui/blob/staging/src/components/radio-button/readme.md)
-- [Select](https://github.com/brainstormforce/force-ui/blob/staging/src/components/select/readme.md)
-- [Switch](https://github.com/brainstormforce/force-ui/blob/staging/src/components/switch/readme.md)
-- [Tabs](https://github.com/brainstormforce/force-ui/blob/staging/src/components/tabs/readme.md)
-- [TextArea](https://github.com/brainstormforce/force-ui/blob/staging/src/components/textarea/readme.md)
-- [Title](https://github.com/brainstormforce/force-ui/blob/staging/src/components/title/readme.md)
-- [Toaster](https://github.com/brainstormforce/force-ui/blob/staging/src/components/toaster/readme.md)
-- [Tooltip](https://github.com/brainstormforce/force-ui/blob/staging/src/components/tooltip/readme.md)
-
+[Storybook App](https://www.chromatic.com/library?appId=628e050aa9c636004a8da069)
 
