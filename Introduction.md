@@ -241,5 +241,5 @@ theme: {
 
 ### Which components are available in Force UI?
 
-[Storybook App](https://www.chromatic.com/library?appId=628e050aa9c636004a8da069)
+[Storybook App](https://brainstormforce.github.io/force-ui/)
 
