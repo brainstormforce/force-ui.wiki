@@ -217,9 +217,8 @@ export const Default = {
 8. Run your tests:
 
 Run the following commands to run the test.
-    
-    * `npm run storybook`
-    * `npm run test`
+* `npm run storybook`
+* `npm run test`
 
 9. You can run the test and see what is happening step by step in the browser. Open your story in the browser and check your `interactions panel`, once the Storybook finishes rendering it will execute the steps defined within the play function, and interact with the component similar to how a user would do it.
 In the interactions panel, you can see the exact steps your test took. You can also use the controls there to pause, restart, or step through each action one by one.
