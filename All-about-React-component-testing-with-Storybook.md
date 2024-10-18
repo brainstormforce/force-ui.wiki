@@ -242,6 +242,7 @@ With these tools and strategies, you’ll be well on your way to writing effecti
 ***
 
 Learn more about:
-- [Writing stories with the play function](https://storybook.js.org/docs/writing-stories/play-function#writing-stories-with-the-play-function)
-- [How to disable a11y tests](https://storybook.js.org/docs/writing-tests/accessibility-testing#how-to-disable-a11y-tests)
 - [UI Testing Handbook](https://storybook.js.org/tutorials/ui-testing-handbook)
+- [Writing stories with the play function](https://storybook.js.org/docs/writing-stories/play-function#writing-stories-with-the-play-function)
+- [Set up CI to run tests](https://storybook.js.org/docs/writing-tests/test-runner#set-up-ci-to-run-tests)
+- [How to disable a11y tests](https://storybook.js.org/docs/writing-tests/accessibility-testing#how-to-disable-a11y-tests)
