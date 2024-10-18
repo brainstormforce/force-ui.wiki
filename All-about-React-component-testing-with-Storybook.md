@@ -237,3 +237,11 @@ In the interactions panel, you can see the exact steps your test took. You can a
 
 
 With these tools and strategies, you’ll be well on your way to writing effective and maintainable tests for your React applications. Testing helps improve the quality of your code and also gives you confidence when making changes down the road!
+
+
+***
+
+Learn more about: 
+    * [Writing stories with the play function](https://storybook.js.org/docs/writing-stories/play-function#writing-stories-with-the-play-function)
+    * [How to disable a11y tests](https://storybook.js.org/docs/writing-tests/accessibility-testing#how-to-disable-a11y-tests)
+    * [UI Testing Handbook](https://storybook.js.org/tutorials/ui-testing-handbook)
