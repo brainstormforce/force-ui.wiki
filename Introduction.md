@@ -19,7 +19,7 @@ npm install @bsf/force-ui@git+https://github.com/brainstormforce/force-ui.git#1.
 
 ### Tailwind CSS Configuration
 
-Defining the Tailwind CSS file for the host plugin. The example below is from the SureRank plugin. In the Force-UI library, we use classNames for components defined in Tailwind CSS configuration, such as color, box-shadow, spacing, font-size, and z-index. When using `withTW` to wrap Tailwind CSS configuration, it extends the library’s configuration with user-defined settings.
+Defining the Tailwind CSS file for the host plugin. The example below is from the SureRank plugin. In the Force-UI library, we use classNames for components defined in Tailwind CSS configuration, such as color, box-shadow, spacing, font-size, and z-index. When using `withTW` to wrap the host plugin Tailwind CSS configuration, it extends the component library’s configuration with user-defined settings.
 
 `withTW` is used to extend and easily override configuration. In the example, we override some colors of the Force-UI library using the color name and a new color value.
 
