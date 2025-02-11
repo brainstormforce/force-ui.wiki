@@ -9,12 +9,12 @@ Force UI library can be installed using npm package manager. Since this library 
 
 Using Force UI as a dependency in package.json -
 ```js
-"@bsf/force-ui": "git+ssh://git@github.com/brainstormforce/force-ui.git#1.1.0",
+"@bsf/force-ui": "git+ssh://git@github.com/brainstormforce/force-ui.git#1.4.1",
 ```
 
 Or run the below command to install:
 ```bash
-npm install @bsf/force-ui@git+https://github.com/brainstormforce/force-ui.git#1.1.0
+npm install @bsf/force-ui@git+https://github.com/brainstormforce/force-ui.git#1.4.1
 ```
 
 ### Tailwind CSS Configuration
