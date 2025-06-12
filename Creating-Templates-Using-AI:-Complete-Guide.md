@@ -34,7 +34,7 @@ If you are working with **GitHub Copilot**, you typically don’t need additiona
 
 If you prefer **Cursor AI**, follow these steps:
 
-1. Copy the contents of your `copilot-instructions.md` file.
+1. Copy the contents of the `./.github/copilot-instructions.md` file.
 2. Create a new rule in Cursor AI and paste the copied content.
 3. Use this rule when generating any template within Cursor AI.
 
