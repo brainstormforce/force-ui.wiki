@@ -1,5 +1,3 @@
-# Creating Templates Using AI: Complete Guide
-
 This guide walks you through creating design templates using AI tools such as GitHub Copilot, Cursor AI, and Figma. Follow the detailed steps and tips below to streamline your template creation workflow.
 
 ---
