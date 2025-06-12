@@ -26,6 +26,9 @@ If you are working with **GitHub Copilot**, you typically don’t need additiona
     }
    ```
 
+![CleanShot 2025-06-12 at 19 12 21](https://github.com/user-attachments/assets/79f73ab2-4dc6-4564-a08a-1d216d543af9)
+
+
    * Make sure the path to your `copilot-instructions.md` file is correct.
 
 ---
@@ -73,12 +76,16 @@ You can create templates directly from Figma designs using the **Figma Context M
 1. Visit: [ <a target="_blank" href="https://github.com/GLips/Figma-Context-MCP?tab=readme-ov-file#macos--linux)(https://github.com/GLips/Figma-Context-MCP?tab=readme-ov-file#macos--linux">Figma Context MCP GitHub</a> ]
 2. In VS Code, create a `.vscode` directory in your project.
 3. Inside `.vscode`, create a `mcp.json` file and paste your configuration.
+
+![CleanShot 2025-06-12 at 19 13 58](https://github.com/user-attachments/assets/6ec048a2-216f-423e-a16d-1826ef61cc14)
+
 4. **Generate a Figma API Key:**
 
    * Go to Figma Dashboard → Profile → Settings → Security
    * Click **Generate new token**
    * Assign **read-only** permission for required scopes
    * Click **Generate**, copy, and use the API key in your MCP config.
+
 
 ---
 
