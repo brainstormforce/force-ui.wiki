@@ -24,7 +24,7 @@ To get started with template development in `force-ui`, follow these steps:
    git checkout -b feat/template-<your-template-name> # Name of your branch
    ````
 
-3. **Add Templates in the Correct Directory**
+3. **Add Templates in the Correct Directory**<br/>
    All templates should be created inside:
 
    ```
