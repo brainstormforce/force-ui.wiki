@@ -10,7 +10,33 @@ Templates are developed and maintained using **Storybook** for isolated componen
 
 Follow these essential practices when creating or updating templates with `force-ui` components:
 
-### 1. 📸 Pull Request Requirements
+### 1. 🧱 Local Environment Setup
+
+To get started with template development in `force-ui`, follow these steps:
+
+1. **Clone the Repository**  
+   Make sure you have access to the internal Git repository and clone it locally.
+
+2. **Create a Branch from `staging`**  
+   Always base your work on the `staging` branch:
+   ```bash
+   git checkout staging
+   git checkout -b feat/template-<your-template-name> # Name of your branch
+   ````
+
+3. **Add Templates in the Correct Directory**
+   All templates should be created inside:
+
+   ```
+   src/templates/
+   ```
+
+4. **Use Proper Structure and Naming**
+   Refer to the section [📁 Naming & Directory Structure](#3--structure-and-naming) for detailed guidance.
+
+---
+
+### 2. 📸 Pull Request Requirements
 
 * **Add a Screenshot or screencast**
   Include a screenshot or screencast with voice of the rendered template in your Pull Request to help reviewers quickly understand the visual result.
@@ -26,7 +52,7 @@ Follow these essential practices when creating or updating templates with `force
 
 ---
 
-### 2. 📁 Structure and Naming
+### 3. 📁 Structure and Naming
 
 - **Use Relevant Title and Directory Path**  
   Organize templates using **clear and consistent grouping**, especially by feature or use-case.  
@@ -55,7 +81,7 @@ title: "Templates/Pricing"
 
 ---
 
-### 3. ✅ Code Quality Standards
+### 4. ✅ Code Quality Standards
 
 * **Fix Lint Issues**
   Ensure the code passes all lint checks (`eslint`, `prettier`, etc.) before pushing changes.
@@ -89,7 +115,7 @@ title: "Templates/Pricing"
 
 ---
 
-### 4. 🎨 Styling Conventions
+### 5. 🎨 Styling Conventions
 
 * **Use the `cn` Utility for Classnames**
   When applying conditional class names, use the `cn()` function (usually a wrapper around `clsx` or `classnames`):
