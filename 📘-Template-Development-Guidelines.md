@@ -103,7 +103,7 @@ title: "Templates/Pricing"
 
 * **CLI command:**
   - First run `npm run storybook`
-  - Now run `npm run test`
+  - Now open another terminal/command, prompt and run `npm run test`
   - You will get details on what issues need to be addressed.
 * **Visual tools:**
   - Open the story.
