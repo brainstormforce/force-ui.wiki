@@ -109,6 +109,7 @@ title: "Templates/Pricing"
   - Open the story.
   - Select the story from he sidebar.
   - Open the Accessibility tab -> Violations / Incomplete
+  - Make sure all issues found under the Violations and Incomplete tabs are resolved.
 
 ![CleanShot 2025-06-25 at 13 32 16@2x](https://github.com/user-attachments/assets/f57c8075-9955-4841-85d5-5c9c5499eec4)
 
