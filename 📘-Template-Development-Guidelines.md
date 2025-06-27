@@ -134,11 +134,11 @@ title: "Templates/Pricing"
 
 Use this checklist before submitting your PR:
 
-* [ ] Screenshot added in PR
-* [ ] Figma design linked
+* [ ] Screenshot/Screencast added in PR
+* [ ] Figma design linked (If available)
 * [ ] Lint issues resolved
-* [ ] Accessibility tested
-* [ ] No `any` used
+* [ ] Accessibility tested and passed
+* [ ] No type `any` used
 * [ ] Templates are responsive
 * [ ] Conditional class names use `cn()`
 * [ ] Follows theme color usage
