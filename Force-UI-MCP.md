@@ -15,6 +15,14 @@ When connected, your AI assistant can:
 
 ---
 
+## Video Tutorial
+
+Watch the setup walkthrough before diving in:
+
+[![Force UI MCP Setup Tutorial](https://img.youtube.com/vi/hzvF0NUMF38/0.jpg)](https://youtu.be/hzvF0NUMF38)
+
+---
+
 ## Prerequisites
 
 - [Node.js](https://nodejs.org/) v18 or later
